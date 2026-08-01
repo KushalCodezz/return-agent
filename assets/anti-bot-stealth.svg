@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradStealth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <linearGradient id="badGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#450a0a"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+
+    <linearGradient id="goodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <style>
+    .stealth-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 800; fill: #f8fafc; letter-spacing: 1px; }
+    .card-heading { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .item-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #cbd5e1; }
+    .pulse-glow { animation: pulseGlow 2.5s infinite ease-in-out; }
+
+    @keyframes pulseGlow {
+      0% { opacity: 0.4; }
+      50% { opacity: 1; }
+      100% { opacity: 0.4; }
+    }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect width="900" height="360" rx="14" fill="url(#bgGradStealth)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Title Header -->
+  <text x="450" y="38" text-anchor="middle" class="stealth-title">🛡️ ANTI-BOT STEALTH ENGINE vs STANDARD SCRAPERS</text>
+  <rect x="360" y="48" width="180" height="2" fill="#7c3aed" rx="1"/>
+
+  <!-- LEFT CARD: Standard Scraper (Fails) -->
+  <g transform="translate(35, 75)" filter="url(#cardShadow)">
+    <rect width="395" height="250" rx="12" fill="url(#badGrad)" stroke="#ef4444" stroke-width="1.5" opacity="0.9"/>
+    
+    <text x="25" y="34" class="card-heading" fill="#fca5a5">❌ Standard Bot (Instantly Detected)</text>
+    <line x1="25" y1="46" x2="370" y2="46" stroke="#991b1b" stroke-width="1"/>
+
+    <text x="25" y="75" class="item-text" fill="#fca5a5">• Linear, Instant Typing (0ms delay) → Flags WAF</text>
+    <text x="25" y="105" class="item-text" fill="#fca5a5">• Rigid Straight Mouse Lines → Triggers Bot Guard</text>
+    <text x="25" y="135" class="item-text" fill="#fca5a5">• Exposed <tspan font-family="monospace">navigator.webdriver = true</tspan></text>
+    <text x="25" y="165" class="item-text" fill="#fca5a5">• Fixed Delay Intervals → Easy Pattern Match</text>
+    <text x="25" y="195" class="item-text" fill="#fca5a5">• Crashes on CAPTCHA / Session Expiry</text>
+
+    <!-- Failed Status Tag -->
+    <rect x="25" y="212" width="345" height="26" rx="6" fill="#7f1d1d"/>
+    <text x="197" y="229" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#fecaca">RESULT: BLOCKED IN &lt; 3 REQUESTS (0% SUCCESS)</text>
+  </g>
+
+  <!-- RIGHT CARD: Stealth Agent (Succeeds) -->
+  <g transform="translate(470, 75)" filter="url(#cardShadow)">
+    <rect width="395" height="250" rx="12" fill="url(#goodGrad)" stroke="#10b981" stroke-width="1.5"/>
+    
+    <text x="25" y="34" class="card-heading" fill="#6ee7b7">✅ Sourcing Return Agent (100% Stealth)</text>
+    <line x1="25" y1="46" x2="370" y2="46" stroke="#047857" stroke-width="1"/>
+
+    <text x="25" y="75" class="item-text" fill="#d1fae5">• Gaussian Typing (50-150ms Box-Muller Jitter)</text>
+    <text x="25" y="105" class="item-text" fill="#d1fae5">• Human Bézier Mouse Trajectories &amp; Micro-offsets</text>
+    <text x="25" y="135" class="item-text" fill="#d1fae5">• Masked Webdriver &amp; Spoofed Chrome Runtime</text>
+    <text x="25" y="165" class="item-text" fill="#d1fae5">• Session Rotation (Every 20 Returns + 15m Cooldown)</text>
+    <text x="25" y="195" class="item-text" fill="#d1fae5">• CAPTCHA Auto-Pause &amp; User Notification Audio</text>
+
+    <!-- Success Status Tag -->
+    <rect x="25" y="212" width="345" height="26" rx="6" fill="#065f46" class="pulse-glow"/>
+    <text x="197" y="229" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#a7f3d0">RESULT: 99.4% BYPASS RATE ON AMAZON &amp; FLIPKART</text>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradVault" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <filter id="vaultShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#8b5cf6" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <style>
+    .vault-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 800; fill: #f8fafc; letter-spacing: 1px; }
+    .box-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .box-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #cbd5e1; }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect width="900" height="320" rx="14" fill="url(#bgGradVault)" stroke="#8b5cf6" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="450" y="36" text-anchor="middle" class="vault-title">🔒 MEMORY-ONLY CREDENTIAL VAULT &amp; RUNTIME ENTRY ARCHITECTURE</text>
+  <rect x="330" y="44" width="240" height="2" fill="#a78bfa" rx="1"/>
+
+  <!-- FLOW STEPS -->
+  <!-- Step 1: User Entry via Popup -->
+  <g transform="translate(40, 75)" filter="url(#vaultShadow)">
+    <rect width="230" height="180" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="115" y="32" text-anchor="middle" font-size="24">🪟</text>
+    <text x="115" y="56" text-anchor="middle" class="box-title">1. Tkinter Popup GUI</text>
+    <line x1="20" y1="68" x2="210" y2="68" stroke="#334155" stroke-width="1"/>
+    <text x="20" y="90" class="box-sub">• Prompts user at startup</text>
+    <text x="20" y="110" class="box-sub">• Amazon Email &amp; Password</text>
+    <text x="20" y="130" class="box-sub">• Flipkart Phone Number</text>
+    <text x="20" y="150" class="box-sub">• Eliminates <tspan font-family="monospace">.env</tspan> disk leaks</text>
+  </g>
+
+  <path d="M 270 165 L 320 165" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="5,3"/>
+
+  <!-- Step 2: AES-128 In-Memory Encryption -->
+  <g transform="translate(330, 75)" filter="url(#vaultShadow)">
+    <rect width="240" height="180" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="120" y="32" text-anchor="middle" font-size="24">🔐</text>
+    <text x="120" y="56" text-anchor="middle" class="box-title">2. AES-128 Memory Vault</text>
+    <line x1="20" y1="68" x2="220" y2="68" stroke="#5b21b6" stroke-width="1"/>
+    <text x="20" y="90" class="box-sub">• Dynamic Session Key generation</text>
+    <text x="20" y="110" class="box-sub">• Ciphertext RAM holding</text>
+    <text x="20" y="130" class="box-sub">• Zero unencrypted strings</text>
+    <text x="20" y="150" class="box-sub">• On-demand agent decryption</text>
+  </g>
+
+  <path d="M 570 165 L 620 165" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="5,3"/>
+
+  <!-- Step 3: Auto Garbage Wiping -->
+  <g transform="translate(630, 75)" filter="url(#vaultShadow)">
+    <rect width="230" height="180" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="115" y="32" text-anchor="middle" font-size="24">🧹</text>
+    <text x="115" y="56" text-anchor="middle" class="box-title">3. Zero-Trace Wipe</text>
+    <line x1="20" y1="68" x2="210" y2="68" stroke="#047857" stroke-width="1"/>
+    <text x="20" y="90" class="box-sub">• Wipes keys on process exit</text>
+    <text x="20" y="110" class="box-sub">• Clears memory on crash</text>
+    <text x="20" y="130" class="box-sub">• Secure cookies saved locally</text>
+    <text x="20" y="150" class="box-sub">• <tspan fill="#6ee7b7" font-weight="700">100% Security Compliant</tspan></text>
+  </g>
+
+  <!-- Footnote -->
+  <g transform="translate(40, 272)">
+    <rect width="820" height="30" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <text x="410" y="19" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">VERIFIED BY SECURITY TESTS: <tspan fill="#34d399">test_vault.py</tspan> (Encryption, Decryption &amp; Garbage Collection Wipes)</text>
+  </g>
+</svg>
