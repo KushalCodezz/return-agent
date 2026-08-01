@@ -1,0 +1,10 @@
+# Core automation
+playwright==1.44.0
+python-dotenv==1.0.1
+
+# Excel I/O
+openpyxl==3.1.4
+
+# Testing
+pytest==8.2.2
+pytest-asyncio==0.23.7
